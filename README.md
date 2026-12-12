@@ -5,7 +5,7 @@
 <a href="https://readme-typing-svg.herokuapp.com"><img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=620&lines=Building+useful+software+for+real-world+problems;Full-stack+development+%C2%B7+Applied+AI+%C2%B7+Data+quality;Based+in+Huntsville%2C+Alabama" alt="Building useful software for real-world problems" /></a>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jared-young-5b4b3318b/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo= googlechrome&logoColor=white)](https://www.youngjared.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.youngjared.com)
 [![Email](https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jyoung10078@gmail.com)
 
 </div>
